@@ -1,2 +1,2 @@
 # prime-demo
-this is a prime demo 
+this is a prime demo.
